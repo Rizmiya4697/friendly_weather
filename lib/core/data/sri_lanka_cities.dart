@@ -1,0 +1,23 @@
+const sriLankaCities = <String>[
+  'Colombo',
+  'Kandy',
+  'Galle',
+  'Jaffna',
+  'Negombo',
+  'Anuradhapura',
+  'Polonnaruwa',
+  'Batticaloa',
+  'Trincomalee',
+  'Kurunegala',
+  'Ratnapura',
+  'Matara',
+  'Badulla',
+  'Nuwara Eliya',
+  'Kegalle',
+  'Kalutara',
+  'Gampaha',
+  'Puttalam',
+  'Hambantota',
+  'Monaragala',
+];
+
